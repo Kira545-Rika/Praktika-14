@@ -1,16 +1,16 @@
 const IMAGE_SRCS = [
 
-  "foto1.jpg",
+  "foto1",
 
-  "foto2.jpg",
+  "foto2",
 
-  "foto3.jpg",
+  "foto3",
 
-  "foto4.jpg",
+  "foto4",
 
-  "foto5.jpg",
+  "foto5",
 
-  "foto6.jpg"
+  "foto6"
 
 ];
 const IMAGE_ASPECTS = [1, 1, 1, 1, 1, 1];
