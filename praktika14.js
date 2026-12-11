@@ -1,16 +1,16 @@
 const IMAGE_SRCS = [
 
-  "foto1",
+  "https://raw.githubusercontent.com/Kira545-Rika/Praktika-14/refs/heads/main/foto1.jpg",
 
-  "foto2",
+  "https://raw.githubusercontent.com/Kira545-Rika/Praktika-14/refs/heads/main/foto2.jpg",
 
-  "foto3",
+  "https://raw.githubusercontent.com/Kira545-Rika/Praktika-14/refs/heads/main/foto3.jpg",
 
-  "foto4",
+  "https://raw.githubusercontent.com/Kira545-Rika/Praktika-14/refs/heads/main/foto4.jpg",
 
-  "foto5",
+  "https://raw.githubusercontent.com/Kira545-Rika/Praktika-14/refs/heads/main/foto5.jpg",
 
-  "foto6"
+  "https://raw.githubusercontent.com/Kira545-Rika/Praktika-14/refs/heads/main/foto6.jpg"
 
 ];
 const IMAGE_ASPECTS = [1, 1, 1, 1, 1, 1];
