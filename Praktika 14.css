@@ -408,9 +408,9 @@
 
     position: fixed;
 
-    left: 100%;
+    left: -12%;
 
-    top: 50%;
+    top: 40%;
 
     transform: translateY(-50%) rotate(-90deg);
 
@@ -443,9 +443,9 @@
 
     position: fixed;
 
-    right: 100%;
+    right: 5%;
 
-    top: 50%;
+    top: 65%;
 
     transform: translateY(50%) rotate(90deg);
 
