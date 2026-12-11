@@ -408,13 +408,13 @@
 
     position: fixed;
 
-    left: -12%;
+    left: 0%;
 
     top: 40%;
 
-    transform: translateY(-50%) rotate(-90deg);
+    transform: translateY(-50%);
 
-    transform-origin: right center;
+    transform-origin: left center;
 
     z-index: var(--z-ui);
 
@@ -443,11 +443,11 @@
 
     position: fixed;
 
-    right: 5%;
+    right: 0;
 
     top: 65%;
 
-    transform: translateY(50%) rotate(90deg);
+    transform: translateY(50%);
 
     transform-origin: right center;
 
@@ -954,7 +954,7 @@
 
 position: relative;
 
-margin-left: 100px;
+margin-left: 0;
 
 z-index: 9999;
 
@@ -966,7 +966,7 @@ z-index: 9999;
 
 position: relative;
 
-margin-left: 100px;
+margin-left: 0;
 
 z-index: 9999;
 
@@ -978,7 +978,7 @@ z-index: 9999;
 
 position: relative;
 
-margin-left: 100px;
+margin-left: 0;
 
 z-index: 9999;
 
